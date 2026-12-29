@@ -13,11 +13,11 @@
             "state": {
               "type": "bases",
               "state": {
-                "file": "TaskNotes/Views/mini-calendar-default.base",
-                "viewName": "Due"
+                "file": "TaskNotes/Views/kanban-default.base",
+                "viewName": "Kanban Board"
               },
               "icon": "tasknotes-simple",
-              "title": "mini-calendar-default"
+              "title": "kanban-default"
             }
           }
         ]
@@ -198,6 +198,8 @@
   },
   "active": "4b7fab2e37bd287e",
   "lastOpenFiles": [
+    "TaskNotes/Views/mini-calendar-default.base",
+    "TaskNotes/Tasks/20261229102701 - flux website update.md",
     "TaskNotes/Tasks/20261229182750 - Advance Static Var Generator.md",
     "TaskNotes/Tasks/20261229182749 - Active Harmonic Filter.md",
     "TaskNotes/Tasks/20261229182747 - capacitor.md",
@@ -218,7 +220,6 @@
     "TaskNotes/Views/tasks-default.base",
     "TaskNotes/Tasks/Soya Chaap.md",
     "TaskNotes/Views/agenda-default.base",
-    "TaskNotes/Tasks/20261229102701 - flux website update.md",
     "AGENTS.md",
     "TaskNotes/Views/calendar-default.base",
     "2026-12-28.md",
@@ -229,10 +230,8 @@
     "Grill/Instructions.md",
     "Grill",
     "TaskNotes/Tasks/20261229104549 - Car songs.md",
-    "TaskNotes/Views/mini-calendar-default.base",
     "_mdbase/settings/dev.tasknotes.md",
     "_mdbase/contracts/tasknotes.settings/1.1.0.md",
-    "_mdbase/contracts/mdbase.app-settings/2.0.0.md",
-    "_mdbase/contracts/tasknotes.settings/1.0.0.md"
+    "_mdbase/contracts/mdbase.app-settings/2.0.0.md"
   ]
 }
