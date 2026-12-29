@@ -46,9 +46,6 @@ formulas:
 views:
   - type: tasknotesKanban
     name: Kanban Board
-    filters:
-      and:
-        - due == "2026-12-29"
     groupBy:
       property: status
       direction: ASC
