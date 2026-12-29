@@ -1,10 +1,10 @@
 ---
-status: open
+status: none
 priority: low
 due: 2026-12-29
 scheduled: 2026-12-29T20:30
 dateCreated: 2026-12-29T16:36:28.363+05:30
-dateModified: 2026-12-29T16:36:35.586+05:30
+dateModified: 2026-12-29T16:36:40.960+05:30
 reminders:
   - id: rem_1798542354597
     type: relative
