@@ -48,8 +48,10 @@ views:
       - formula.longBreaks
       - file.name
     sort:
-      - property: formula.pomodoroDate
+      - property: formula.focusTime
         direction: DESC
+      - property: formula.pomodoroDate
+        direction: ASC
   - type: table
     name: Monthly
     groupBy:

@@ -6,13 +6,14 @@ This workspace is a TaskNotes/Obsidian vault (`mdbase.yaml`, task type in `_mdba
 
 - **Task location**: `TaskNotes/Tasks/` (create folder if missing). One task per `.md` file.
 - **Identification**: a task is any note whose frontmatter `tags` contains `task` (per vault config). Keep the `task` tag on every task.
-- **Frontmatter**: write valid YAML matching `_mdbase/types/task.md` field names/mapping (1:1 names like `status`, `priority`, `due`, `scheduled`, `contexts`, `projects`, `timeEstimate`, `dateCreated`, `completedDate`, `recurrence`, `reminders`, `blockedBy`, `timeEntries`, `tags`).
+- **Frontmatter**: write valid YAML matching `_mdbase/types/task.md` field names/mapping (1:1 names like `status`, `priority`, `due`, `scheduled`, `contexts`, `projects`, `timeEstimate`, `dateCreated`, `completedDate`, `recurrence`, `reminders`, `blockedBy`, `timeEntries`, `pomodoros`, `tags`).
 - **Defaults for new tasks**: `status: none` (unless specified), `priority: normal` (unless specified), `dateCreated`: current local ISO 8601 timestamp with timezone, `id`: unique timestamp-style id (e.g. `YYYYMMDDHHmmss`), `tags` includes `task`.
 - **Projects**: store as wikilinks in frontmatter, e.g. `projects: ["[[Flux]]"]` (`link_write_format: wikilink`).
 - **Dates/times**: accept `YYYY-MM-DD`, `today`, `tomorrow`, or relative dates; times like `14:00`, `2:00 pm`, `11.30`. When a time is present store `due`/`scheduled` as local ISO datetime with timezone; when date-only, store `YYYY-MM-DD`.
 - **Task lookup (for commands that target an existing task)**: match by exact/partial title (case-insensitive), filename, or `id`. If multiple tasks match, list matches and ask the user to clarify; if none match, say so. Before destructive changes, confirm the target.
 - **Safety**: for `/delete` always confirm before removing. For bulk/ambiguous edits, show what will change.
 - **Plugin-runtime note**: these commands operate on vault files directly (not the Obsidian TaskNotes plugin runtime). Live UI features (pomodoro timer UI, calendar sync, MCP/API, interactive NLP modal, drag/drop kanban) are plugin-runtime features; file changes here will be reflected when the vault is open.
+- **Pomodoro / time tracking**: `/starttime` and `/endtime` maintain the `pomodoros` frontmatter array on the task note (single source of truth; do not also duplicate into `timeEntries`). `TaskNotes/Views/pomodoro-stats.base` reads `pomodoros` entries with `startTime` and shows each task's completed sessions and focus time computed from `startTime` → `endTime` (omit `plannedDuration` so elapsed time is used). The plugin's built-in Pomodoro panel reads `data.json` by default, so file-based entries only appear there if pomodoro storage is set to notes.
 
 ## Command format
 
@@ -181,6 +182,12 @@ Remove a specific blocker (or all blockers) from `blockedBy`.
 
 #### `/log <task> <duration|start-end> [note]`
 Append a `timeEntries` entry (schema: `startTime`, `endTime` ISO datetimes; optional `description`; `duration` minutes). If only a duration is given, log it ending now (or ask if ambiguous). This is file-based logging (not a live running timer).
+
+#### `/starttime <task> [time]`
+Open a Pomodoro work session: append an entry to `pomodoros` frontmatter with a unique `id` (e.g. `pomo_YYYYMMDDHHmmss`), `type: work`, `startTime` (given time or now, local ISO datetime with timezone), `completed: false`, and `activePeriods: [{ startTime }]`. Does not change `status`. If an unfinished entry (no `endTime`) already exists, report it and ask before adding another. This makes the task's start time visible in `TaskNotes/Views/pomodoro-stats.base`.
+
+#### `/endtime <task> [time]`
+Close the task's unfinished `pomodoros` entry: set `endTime` (given time or now, local ISO datetime with timezone), `completed: true`, and `activePeriods[0].endTime`. Focus time in `TaskNotes/Views/pomodoro-stats.base` is then computed from `startTime` → `endTime` (rounded minutes); do not set `plannedDuration`. If no open entry exists, say so.
 
 #### `/archive <task>`
 Archive a task (set/ensure archived handling consistent with TaskNotes: add `archived` tag / follow vault conventions). If configured move-on-archive is desired, note that actual move automation is plugin-runtime; file-based fallback is to tag as archived.

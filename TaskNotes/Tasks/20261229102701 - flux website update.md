@@ -1,14 +1,24 @@
 ---
 id: "20261229102701"
 title: flux website update
-status: in-progress
+status: done
 priority: high
 due: 2026-12-29
 dateCreated: 2026-12-29T10:27:01+05:30
 tags:
   - task
-dateModified: 2026-12-29T18:27:58.569+05:30
-tasknotes_manual_order: tnririririri
+dateModified: 2026-12-29T20:31:43.484+05:30
+tasknotes_manual_order: tniririririr
+pomodoros:
+  - id: pomo_20261229184000
+    type: work
+    startTime: 2026-12-29T18:40:00+05:30
+    endTime: 2026-12-29T20:32:00+05:30
+    completed: true
+    activePeriods:
+      - startTime: 2026-12-29T18:40:00+05:30
+        endTime: 2026-12-29T20:32:00+05:30
+completedDate: 2026-12-29
 ---
 
 ## Subtasks
