@@ -1,0 +1,52 @@
+/* Priority tag pills: #P1 red, #P2 amber, #P3 green.
+   Works in Reading view and Live Preview / Source mode. */
+
+/* P1 — Must do */
+a.tag[href="#P1"],
+.cm-s-obsidian span.cm-hashtag.cm-tag-P1 {
+  --tag-color: #ffffff;
+  --tag-background: #d93025;
+  --tag-border-color: #d93025;
+  color: #ffffff;
+  background-color: #d93025;
+  border-color: #d93025;
+}
+
+/* P2 — Should do */
+a.tag[href="#P2"],
+.cm-s-obsidian span.cm-hashtag.cm-tag-P2 {
+  --tag-color: #241600;
+  --tag-background: #f59e0b;
+  --tag-border-color: #f59e0b;
+  color: #241600;
+  background-color: #f59e0b;
+  border-color: #f59e0b;
+}
+
+/* P3 — Nice to have */
+a.tag[href="#P3"],
+.cm-s-obsidian span.cm-hashtag.cm-tag-P3 {
+  --tag-color: #ffffff;
+  --tag-background: #16a34a;
+  --tag-border-color: #16a34a;
+  color: #ffffff;
+  background-color: #16a34a;
+  border-color: #16a34a;
+}
+
+/* Rounded pill edges for the split hash/name spans in Live Preview */
+.cm-s-obsidian span.cm-hashtag-begin.cm-tag-P1,
+.cm-s-obsidian span.cm-hashtag-begin.cm-tag-P2,
+.cm-s-obsidian span.cm-hashtag-begin.cm-tag-P3 {
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+  padding-left: 7px;
+}
+
+.cm-s-obsidian span.cm-hashtag-end.cm-tag-P1,
+.cm-s-obsidian span.cm-hashtag-end.cm-tag-P2,
+.cm-s-obsidian span.cm-hashtag-end.cm-tag-P3 {
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+  padding-right: 7px;
+}

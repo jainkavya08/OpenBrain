@@ -1,0 +1,9 @@
+{
+  "showRibbon": false,
+  "cssTheme": "Baseline",
+  "showViewHeader": true,
+  "enabledCssSnippets": [
+    "priority-colors"
+  ],
+  "nativeMenus": false
+}
