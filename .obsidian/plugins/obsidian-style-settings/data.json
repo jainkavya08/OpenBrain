@@ -26,5 +26,6 @@
   "baseline-style@@nav-indentation-guide-color": "var(--text-faint)",
   "baseline-style@@colorful-frame": false,
   "baseline-style@@empty-state-logo-off": false,
-  "baseline-style@@hover-ribbon": false
+  "baseline-style@@hover-ribbon": false,
+  "baseline-style@@bold-color@@dark": "#DC6565"
 }

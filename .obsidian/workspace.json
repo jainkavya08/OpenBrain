@@ -11,13 +11,17 @@
             "id": "4b7fab2e37bd287e",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "TaskNotes/Views/kanban-default.base",
-                "viewName": "Kanban Board"
+                "file": "Notes/Flux Requirements.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "tasknotes-simple",
-              "title": "kanban-default"
+              "icon": "lucide-file",
+              "title": "Flux Requirements"
             }
           }
         ]
@@ -82,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 275.578125
   },
   "right": {
     "id": "fd75085d95c3b38f",
@@ -196,8 +200,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "81ca32e22a3835c9",
+  "active": "4b7fab2e37bd287e",
   "lastOpenFiles": [
+    "AGENTS.md",
+    "Notes/Flux Requirements.md",
+    "Notes",
     "TaskNotes/Views/kanban-default.base",
     "Untitled.md",
     "TaskNotes/Tasks/20261229102701 - flux website update.md",
@@ -221,7 +228,6 @@
     "TaskNotes/Views/tasks-default.base",
     "TaskNotes/Tasks/Soya Chaap.md",
     "TaskNotes/Views/agenda-default.base",
-    "AGENTS.md",
     "TaskNotes/Views/calendar-default.base",
     "2026-12-28.md",
     "Grill/concepts.json",
@@ -229,7 +235,6 @@
     "Grill/concept-extraction-cache.json",
     "Grill/mastery.json",
     "Grill/Instructions.md",
-    "Grill",
     "TaskNotes/Tasks/20261229104549 - Car songs.md",
     "_mdbase/settings/dev.tasknotes.md",
     "_mdbase/contracts/tasknotes.settings/1.1.0.md"
