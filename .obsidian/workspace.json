@@ -196,10 +196,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4b7fab2e37bd287e",
+  "active": "81ca32e22a3835c9",
   "lastOpenFiles": [
-    "TaskNotes/Views/mini-calendar-default.base",
+    "TaskNotes/Views/kanban-default.base",
+    "Untitled.md",
     "TaskNotes/Tasks/20261229102701 - flux website update.md",
+    "TaskNotes/Views/mini-calendar-default.base",
     "TaskNotes/Tasks/20261229182750 - Advance Static Var Generator.md",
     "TaskNotes/Tasks/20261229182749 - Active Harmonic Filter.md",
     "TaskNotes/Tasks/20261229182747 - capacitor.md",
@@ -216,7 +218,6 @@
     "TaskNotes/Tasks/20261229182738 - MCB.md",
     "TaskNotes/Tasks/20261229182740 - Transducer & Isolators.md",
     "TaskNotes/Tasks/20261229182735 - Terminal Block.md",
-    "TaskNotes/Views/kanban-default.base",
     "TaskNotes/Views/tasks-default.base",
     "TaskNotes/Tasks/Soya Chaap.md",
     "TaskNotes/Views/agenda-default.base",
@@ -231,7 +232,6 @@
     "Grill",
     "TaskNotes/Tasks/20261229104549 - Car songs.md",
     "_mdbase/settings/dev.tasknotes.md",
-    "_mdbase/contracts/tasknotes.settings/1.1.0.md",
-    "_mdbase/contracts/mdbase.app-settings/2.0.0.md"
+    "_mdbase/contracts/tasknotes.settings/1.1.0.md"
   ]
 }
