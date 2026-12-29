@@ -192,15 +192,16 @@
       "tasknotes:Open agenda view": false,
       "tasknotes:Open Kanban board": false,
       "tasknotes:Open Pomodoro timer": false,
-      "tasknotes:Create new task": false
+      "tasknotes:Create new task": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "4b7fab2e37bd287e",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/20261229102701 - flux website update.md",
+    "TaskNotes/Views/agenda-default.base",
     "TaskNotes/Views/calendar-default.base",
     "TaskNotes/Views/kanban-default.base",
-    "TaskNotes/Views/agenda-default.base",
-    "TaskNotes/Tasks/20261229102701 - flux website update.md",
     "AGENTS.md",
     "2026-12-28.md",
     "Grill/concepts.json",
