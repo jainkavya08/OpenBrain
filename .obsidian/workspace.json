@@ -4,33 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "2b9e6c145bc4f0d1",
+        "id": "b022fc0016ee10e7",
         "type": "tabs",
         "children": [
           {
-            "id": "4b7fab2e37bd287e",
+            "id": "dbfe42fd1be7966d",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "tidylinks-view",
               "state": {
-                "file": "TaskNotes/Views/pomodoro-stats.base",
-                "viewName": "Daily"
+                "file": "Bookmarks/Website.md"
               },
-              "icon": "lucide-table",
-              "title": "pomodoro-stats"
-            }
-          },
-          {
-            "id": "15e12622c0a1d54f",
-            "type": "leaf",
-            "state": {
-              "type": "bases",
-              "state": {
-                "file": "TaskNotes/Views/kanban-default.base",
-                "viewName": "Kanban Board"
-              },
-              "icon": "tasknotes-simple",
-              "title": "kanban-default"
+              "icon": "bookmark",
+              "title": "Website"
             }
           }
         ]
@@ -173,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "tasks/2026-12-28.md",
+                "file": "Bookmarks/Website.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -181,12 +167,39 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "15e12622c0a1d54f",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "TaskNotes/Views/kanban-default.base",
+                "viewName": "Kanban Board"
+              },
+              "icon": "tasknotes-simple",
+              "title": "kanban-default"
+            }
+          },
+          {
+            "id": "4b7fab2e37bd287e",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "TaskNotes/Views/tasks-default.base",
+                "viewName": "Today"
+              },
+              "icon": "tasknotes-simple",
+              "title": "tasks-default"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 395.33203125,
     "collapsed": true
   },
   "left-ribbon": {
@@ -206,45 +219,56 @@
       "tasknotes:Open Kanban board": false,
       "tasknotes:Open Pomodoro timer": false,
       "tasknotes:Create new task": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "linkshelf:LinkStowr Sync": false,
+      "atelier-home:Open The Atelier Studio": false,
+      "atelier-home:Open Atelier Full Calendar": false,
+      "atelier-home:Toggle Sticky Jot Overlay": false,
+      "openmarks:Open OpenMarks": false,
+      "clip-tidy:Clip Tidy：整理记录": false
     }
   },
-  "active": "4b7fab2e37bd287e",
+  "active": "dbfe42fd1be7966d",
   "lastOpenFiles": [
+    "_tidylinks-assets/icon-lllab.svg",
+    "_tidylinks-assets/cover-01smfic11dk14e.jpg",
+    "_tidylinks-assets/icon-0zkcw8w1yygprj.ico",
+    "_tidylinks-assets/cover-1da8emo1g0777j.png",
+    "Bookmarks/Website.md",
+    "Bookmarks/Website.md",
+    "_tidylinks-assets/custom-136tgnv1362akx.png",
+    "Bookmarks/Instagram Links.md",
+    "New link board.md",
+    "Bookmarks",
+    "TaskNotes/Views/agenda-default.base",
+    "TaskNotes/Tasks/20261230124300 - test.md",
+    "Templates/Area.md",
+    "Projects/Welcome to The Atelier.md",
+    "Templates/Script.md",
+    "Templates/Book Note.md",
+    "Templates/Goal.md",
+    "Templates/Project.md",
+    "Templates/Weekly Review.md",
+    "Templates/Daily Note.md",
+    "Templates",
+    "Content",
+    "Books",
+    "Goals",
+    "Areas",
+    "Projects",
+    "Daily",
+    "_tidylinks-assets/cover-0nyevvv16b4hpn.png",
+    "Untitled.md",
+    "TaskNotes/Tasks/20261230083613 - ratio and proportion planning.md",
     "Notes/Flux/Meeting Notes.md",
-    "TaskNotes/Views/kanban-default.base",
-    "TaskNotes/Views/pomodoro-stats.base",
     "Notes/Flux/Flux Requirements.md",
     "TaskNotes/Tasks/20261229195722 - hiring post.md",
-    "TaskNotes/Views/relationships.base",
-    "TaskNotes/Views/tasks-default.base",
-    "TaskNotes/Views/mini-calendar-default.base",
-    "TaskNotes/Views/calendar-default.base",
-    "TaskNotes/Views/agenda-default.base",
     "TaskNotes/Tasks/20261229195233 - careers tab.md",
     "AGENTS.md",
-    "Notes/Flux",
-    "Untitled.md",
-    "Notes",
     "TaskNotes/Tasks/20261229102701 - flux website update.md",
     "TaskNotes/Tasks/20261229182750 - Advance Static Var Generator.md",
     "TaskNotes/Tasks/20261229182749 - Active Harmonic Filter.md",
     "TaskNotes/Tasks/20261229182747 - capacitor.md",
-    "TaskNotes/Tasks/20261229182748 - Static voltage regulator.md",
-    "TaskNotes/Tasks/20261229182746 - Thyristor Switching Module.md",
-    "TaskNotes/Tasks/20261229182745 - Detuned Reactor.md",
-    "TaskNotes/Tasks/20261229182743 - Fuse and Fuse Link.md",
-    "TaskNotes/Tasks/20261229182742 - SPD.md",
-    "TaskNotes/Tasks/20261229182744 - Automatic Power factor Controller.md",
-    "TaskNotes/Tasks/20261229182741 - Timing Controllers.md",
-    "TaskNotes/Tasks/20261229182736 - Cables and wires.md",
-    "TaskNotes/Tasks/20261229182737 - Current Monitoring relay.md",
-    "TaskNotes/Tasks/20261229182739 - Fan Gaurds.md",
-    "TaskNotes/Tasks/20261229182738 - MCB.md",
-    "TaskNotes/Tasks/20261229182740 - Transducer & Isolators.md",
-    "TaskNotes/Tasks/20261229182735 - Terminal Block.md",
-    "TaskNotes/Tasks/Soya Chaap.md",
-    "2026-12-28.md",
-    "Grill/concepts.json"
+    "TaskNotes/Tasks/20261229182748 - Static voltage regulator.md"
   ]
 }

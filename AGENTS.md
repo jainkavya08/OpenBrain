@@ -205,3 +205,47 @@ Create a new task (same defaults/format as `/add`) and link it to the parent. Us
 - After `/add` or any mutating command, report what changed (file path + key fields).
 - After query commands, show a compact readable list/table and counts.
 - When a command is ambiguous or missing required info (e.g. no task name for `/add`), ask a brief clarifying question.
+
+---
+
+## Bookmarks (TidyLinks)
+
+This vault uses the TidyLinks plugin for bookmark boards stored as markdown notes with `tidylinks: true` frontmatter.
+
+### Files
+- `Bookmarks/Website.md` — normal website links (non-Instagram).
+- `Bookmarks/Instagram Links.md` — Instagram links only (`instagram.com` URLs).
+
+### Core rule
+For every link, write the **URL + a one-word group** and make sure the card **renders a title, a cover image, and a favicon**. No short note, no IDs/comments, no extra text — just the group heading and the link line. Never leave a bare/domain-only URL (that renders an empty card).
+
+### When the user sends links
+1. **Classify each link**
+   - Instagram link (`instagram.com` / `www.instagram.com` / `instagr.am`) -> `Bookmarks/Instagram Links.md`.
+   - Otherwise -> `Bookmarks/Website.md`.
+2. **Inspect the site** (non-Instagram) to pick the right group **and get its real page title + cover image + favicon** (needed for step 6). Write no short note.
+3. **Grouping (Website.md)**
+   - Auto-group by topic using a **single-word group name** (e.g., `Tech`, `AI`, `Design`, `Dev`, `Shopping`, `Finance`, `Learning`, `Tools`, `Reference`).
+   - Reuse an existing group or create `## <OneWord>` (plain heading, no ID/comment).
+4. **Grouping (Instagram Links.md)**
+   - **Do NOT auto-group.** Only group when the user explicitly provides categories/tags (e.g., `#tech #ai`), using a one-word group heading (e.g., `## Tech`).
+   - If no category is provided, keep it in `## Inbox` (or `## General` if present).
+5. **Exact format to write**
+   ```
+   ## <OneWord>
+
+   - [Real Page Title](https://example.com/) <!-- tl:{"cover":"_tidylinks-assets/cover-xxxx.png","favicon":"_tidylinks-assets/icon-xxxx.ico"} -->
+   ```
+   - **Required**: a real title + `cover` + `favicon` (per step 6) — the card must show all three.
+   - Frontmatter stays as-is (`tidylinks: true`, `view:`). Preserve existing links; append under the correct group.
+6. **Every link MUST render title + cover image + favicon** (do NOT rely on auto-fetch): writing a link directly to the file does not trigger TidyLinks' preview fetch — it only runs on in-app add/refresh, and sites may also block it (Cloudflare/403). So wire all three yourself:
+   - **Title**: write a real page title in `[Title](url)` — fetch the site to get its title; if the fetch is blocked, use a sensible manual title. Never use the bare domain as the title.
+   - **Cover image**: look in `_tidylinks-assets/` for a cached cover for that URL. If none exists, fetch the site's `og:image` (or main image) yourself and save it into `_tidylinks-assets/`, then reference it. Always **view the image first** to confirm it belongs to that site.
+   - **Favicon**: look in `_tidylinks-assets/` for that site's cached icon. If none exists, fetch `/favicon.ico` (or the apple-touch-icon) and save it into `_tidylinks-assets/`, then reference it.
+   - Reference both in one meta tag: `<!-- tl:{"cover":"_tidylinks-assets/...","favicon":"_tidylinks-assets/..."} -->`. Use the local `_tidylinks-assets/...` path (not a remote URL) so it works offline.
+   - **Verify before reporting**: the link line must contain a real title AND both `cover` and `favicon` keys. If any is missing, fix it — do not report the link as done.
+7. **Dedup**: if the URL already exists in the target note, report it and skip.
+8. **Report**: the URL, target file, group, any new group created, and confirm the card renders **title + cover + favicon**.
+
+### User category hints
+- If the user includes hashtags/categories with a link (e.g., `#tech #ai`), treat them as the requested group/category for that link (especially relevant for Instagram links; for Website links they override/guide auto-grouping).
