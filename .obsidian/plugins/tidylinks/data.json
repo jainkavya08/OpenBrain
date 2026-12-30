@@ -1,0 +1,10 @@
+{
+  "language": "en",
+  "defaultView": "grid",
+  "fetchPreviews": true,
+  "cacheImagesLocally": true,
+  "assetFolder": "_tidylinks-assets",
+  "hideAssetFolder": true,
+  "stripTracking": true,
+  "fetchTimeoutSeconds": 5
+}
