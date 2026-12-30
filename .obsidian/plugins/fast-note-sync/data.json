@@ -2,9 +2,6 @@
   "syncEnabled": true,
   "configSyncEnabled": false,
   "logEnabled": "off",
-  "api": "http://192.168.0.106:9000",
-  "apiToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOjEsIm5pY2tuYW1lIjoiIiwidG9rZW5JZCI6NSwibm9uY2UiOiJTZllPbnlwVVE0Rm9yVnA2IiwiaXNzIjoiZmFzdC1ub3RlLXN5bmMtc2VydmljZSIsInN1YiI6InVzZXItdG9rZW4iLCJleHAiOjE4MzAxNDI5MzYsIm5iZiI6MTc5ODYwNjkzNiwiaWF0IjoxNzk4NjA2OTM2LCJqdGkiOiIxIn0.UWoAcd2a_IGqY6sJ6ZN4FAt9mOKe8nNwQ2zdpkBbmvM",
-  "vault": "OpenBrain",
   "startupDelay": 500,
   "offlineSyncStrategy": "",
   "syncExcludeFolders": "[{\"pattern\":\".obsidian/community-plugins.json\",\"caseSensitive\":false}]",
@@ -35,9 +32,7 @@
   "maxConcurrentUploads": 20,
   "showConcurrencyIndicator": true,
   "showSyncIndicator": false,
-  "autoRedirectEnabled": true,
   "allowedRedirectDomains": "",
-  "wsPreProbeEnabled": true,
   "mobileToastTop": 110,
   "mobileBlurPauseEnabled": true,
   "binarySyncLimitEnabled": true,
@@ -46,5 +41,8 @@
   "attachmentSyncLimit": 50,
   "hashSyncLimitEnabled": false,
   "hashSyncLimit": 50000,
-  "largeFileNoticeShown": []
+  "largeFileNoticeShown": [],
+  "apiToken": "fns-enc2:9a86b5979db89c96b096b5b6aa85b6ceb196b68cb691adca9cbcb6c9b6948fa7a9bcb5c6d19a86b5ce9ea8ae96b095ba8cb692ca8fa6cd8b8aa6a8ce93b6959096b69688969bb8c68da5a8cab5a5bcb6c9b1ac88969d92c68aa6cdaa96b096b5aba59393af9d919388a9a9bacfad92c686a991becdb69688969ea7b185b6959096a592b9859bbcce8a9dccad93b3a7b1ca9d92b28b9ccda9869b929395a5acb68cb691b1cea696b6c9b691a985a5a7b68b9bb8c68da5a8cb96b3bcb5939ab7be96b095bacbb285be87b1bbb6cab285a68cb692ca96a596b6c9b2ab9ccab0bba688b1959485b19688969ea8b9cfb6959087b18594cbb195becdb0abb2cdb3bcb58e9bb89496b096b687b691cfd1aaa890be9c9bcd9ea0b6b88ea6c98cb5c9a5b1cbb9be8bc692b0b49ac791b188aecd859b8f94bd9d9289b2",
+  "api": "http://192.168.0.106:9000",
+  "vault": "OpenBrain"
 }

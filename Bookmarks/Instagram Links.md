@@ -3,6 +3,5 @@ tidylinks: true
 view: grid
 ---
 
-## Links
+## Inbox
 
-## Notes

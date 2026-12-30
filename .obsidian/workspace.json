@@ -11,13 +11,12 @@
             "id": "dbfe42fd1be7966d",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "tidylinks-view",
               "state": {
-                "file": "TaskNotes/Views/agenda-default.base",
-                "viewName": "Agenda"
+                "file": "Bookmarks/Website.md"
               },
-              "icon": "tasknotes-simple",
-              "title": "agenda-default"
+              "icon": "bookmark",
+              "title": "Website"
             }
           }
         ]
@@ -160,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "TaskNotes/Views/agenda-default.base",
+                "file": "Bookmarks/Website.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -231,7 +230,17 @@
   },
   "active": "dbfe42fd1be7966d",
   "lastOpenFiles": [
+    "_tidylinks-assets/icon-lllab.svg",
+    "_tidylinks-assets/cover-01smfic11dk14e.jpg",
+    "_tidylinks-assets/icon-0zkcw8w1yygprj.ico",
+    "_tidylinks-assets/cover-1da8emo1g0777j.png",
+    "Bookmarks/Website.md",
+    "Bookmarks/Website.md",
+    "_tidylinks-assets/custom-136tgnv1362akx.png",
+    "Bookmarks/Instagram Links.md",
     "New link board.md",
+    "Bookmarks",
+    "TaskNotes/Views/agenda-default.base",
     "TaskNotes/Tasks/20261230124300 - test.md",
     "Templates/Area.md",
     "Projects/Welcome to The Atelier.md",
@@ -248,11 +257,8 @@
     "Areas",
     "Projects",
     "Daily",
-    "_tidylinks-assets/icon-1jfa60s1kvmb53.ico",
     "_tidylinks-assets/cover-0nyevvv16b4hpn.png",
-    "_tidylinks-assets",
     "Untitled.md",
-    "TaskNotes/Views/tasks-default.base",
     "TaskNotes/Tasks/20261230083613 - ratio and proportion planning.md",
     "Notes/Flux/Meeting Notes.md",
     "Notes/Flux/Flux Requirements.md",
@@ -263,10 +269,6 @@
     "TaskNotes/Tasks/20261229182750 - Advance Static Var Generator.md",
     "TaskNotes/Tasks/20261229182749 - Active Harmonic Filter.md",
     "TaskNotes/Tasks/20261229182747 - capacitor.md",
-    "TaskNotes/Tasks/20261229182748 - Static voltage regulator.md",
-    "TaskNotes/Tasks/20261229182746 - Thyristor Switching Module.md",
-    "TaskNotes/Tasks/20261229182745 - Detuned Reactor.md",
-    "TaskNotes/Tasks/20261229182743 - Fuse and Fuse Link.md",
-    "TaskNotes/Tasks/20261229182742 - SPD.md"
+    "TaskNotes/Tasks/20261229182748 - Static voltage regulator.md"
   ]
 }
