@@ -1,0 +1,377 @@
+{
+  "userName": "",
+  "permissionMode": "normal",
+  "model": "opencode:opencode/big-pickle",
+  "thinkingBudget": "high",
+  "effortLevel": "default",
+  "serviceTier": "default",
+  "enableAutoTitleGeneration": true,
+  "titleGenerationLocale": "",
+  "titleGenerationModel": "",
+  "excludedTags": [],
+  "autoAttachFocusedNote": true,
+  "mediaFolder": "",
+  "systemPrompt": "",
+  "useClaudianSystemPrompt": true,
+  "persistentExternalContextPaths": [],
+  "sharedEnvironmentVariables": "",
+  "envSnippets": [],
+  "customContextLimits": {},
+  "customModelAliases": {},
+  "keyboardNavigation": {
+    "scrollUpKey": "w",
+    "scrollDownKey": "s",
+    "focusInputKey": "i"
+  },
+  "requireCommandOrControlEnterToSend": false,
+  "locale": "",
+  "providerConfigs": {
+    "antigravity": {
+      "catalogsByHost": {},
+      "cliPath": "",
+      "cliPathsByHost": {},
+      "enabled": false,
+      "environmentHash": "",
+      "environmentVariables": "",
+      "modelAliases": {},
+      "preferredReasoningByModel": {},
+      "visibleModels": []
+    },
+    "claude": {
+      "enabled": false,
+      "safeMode": "acceptEdits",
+      "cliPath": "",
+      "cliPathsByHost": {},
+      "loadUserSettings": true,
+      "enableChrome": false,
+      "enableBangBash": false,
+      "promptSuggestions": false,
+      "agentProgressSummaries": false,
+      "visibleModels": null,
+      "customModels": "",
+      "discoveredModels": [],
+      "defaultModel": "opus",
+      "lastModel": "haiku",
+      "modelEnvironmentType": "",
+      "titleModelEnvironmentType": "",
+      "environmentVariables": "",
+      "environmentHash": ""
+    },
+    "codex": {
+      "enabled": true,
+      "safeMode": "workspace-write",
+      "cliPath": "",
+      "cliPathsByHost": {},
+      "customModels": "",
+      "discoveredModels": [
+        {
+          "model": "gpt-6-luna",
+          "displayName": "GPT-6 Luna",
+          "description": "Fast and affordable model for easier tasks.",
+          "supportedReasoningEfforts": [
+            {
+              "value": "low",
+              "description": "Fast responses with lighter reasoning"
+            },
+            {
+              "value": "medium",
+              "description": "Balances speed and reasoning depth for everyday tasks"
+            },
+            {
+              "value": "high",
+              "description": "Greater reasoning depth for complex problems"
+            },
+            {
+              "value": "xhigh",
+              "description": "Extra high reasoning depth for complex problems"
+            },
+            {
+              "value": "max",
+              "description": "Maximum reasoning depth for the hardest problems"
+            }
+          ],
+          "defaultReasoningEffort": "medium",
+          "serviceTiers": [],
+          "defaultServiceTier": null,
+          "inputModalities": [
+            "text",
+            "image"
+          ],
+          "isDefault": true
+        },
+        {
+          "model": "gpt-5.6-luna",
+          "displayName": "GPT-5.6 Luna",
+          "description": "Legacy fast model for simpler tasks.",
+          "supportedReasoningEfforts": [
+            {
+              "value": "low",
+              "description": "Fast responses with lighter reasoning"
+            },
+            {
+              "value": "medium",
+              "description": "Balances speed and reasoning depth for everyday tasks"
+            },
+            {
+              "value": "high",
+              "description": "Greater reasoning depth for complex problems"
+            },
+            {
+              "value": "xhigh",
+              "description": "Extra high reasoning depth for complex problems"
+            },
+            {
+              "value": "max",
+              "description": "Maximum reasoning depth for the hardest problems"
+            }
+          ],
+          "defaultReasoningEffort": "medium",
+          "serviceTiers": [],
+          "defaultServiceTier": null,
+          "inputModalities": [
+            "text",
+            "image"
+          ],
+          "isDefault": false
+        }
+      ],
+      "modelAliases": {},
+      "visibleModels": null,
+      "enableUltraEffort": true,
+      "reasoningSummary": "detailed",
+      "environmentVariables": "",
+      "environmentHash": "runtime-input:v1:ed54f4f5238abeec7f65a5da1e468c9a639e157a7d1c7753b53f54ba1196e8a0",
+      "catalogTimestamp": 1798709771616,
+      "catalogFingerprint": "2:9c111f381fee7ebcb21d74417215f1ac9536e17e53c19c46b9b3797ae2bb2de6",
+      "installationMethodsByHost": {},
+      "wslDistroOverridesByHost": {}
+    },
+    "grok": {
+      "catalogsByHost": {},
+      "cliPath": "",
+      "cliPathsByHost": {},
+      "enabled": false,
+      "environmentHash": "",
+      "environmentVariables": "",
+      "modelAliases": {},
+      "planBasePermissionMode": "normal",
+      "preferredReasoningByModel": {},
+      "visibleModels": null
+    },
+    "opencode": {
+      "availableModes": [
+        {
+          "description": "The default agent. Executes tools based on configured permissions.",
+          "id": "build",
+          "name": "Build"
+        },
+        {
+          "description": "Read-only agent for exploring the codebase and planning work before implementation.",
+          "id": "plan",
+          "name": "Plan"
+        }
+      ],
+      "catalogTimestamp": 1798716939721,
+      "cliPath": "",
+      "cliPathsByHost": {
+        "device:217b307d-bfc9-411d-9757-50810042d111": "/usr/share/opencode/opencode-cli"
+      },
+      "discoveredModels": [
+        {
+          "label": "opencode/Big Pickle",
+          "rawId": "opencode/big-pickle"
+        },
+        {
+          "label": "opencode/DeepSeek V4.1 Flash 1214 Free",
+          "rawId": "opencode/deepseek-v4.1-flash-free"
+        },
+        {
+          "label": "opencode/Muse Ember 1.1 Free",
+          "rawId": "opencode/muse-ember-1.1-free"
+        },
+        {
+          "label": "opencode/SubQ Savant 1.4 Free",
+          "rawId": "opencode/subq-savant-1.4-free"
+        },
+        {
+          "label": "opencode/Flint 1.1 Free",
+          "rawId": "opencode/flint-v1.1-free"
+        },
+        {
+          "label": "opencode/Hy4 flash Free",
+          "rawId": "opencode/hy4-flash-free"
+        },
+        {
+          "label": "opencode/Iceman Free",
+          "rawId": "opencode/iceman-free"
+        },
+        {
+          "label": "opencode/Nemotron 3.5 Super VL Free",
+          "rawId": "opencode/nemotron-3.5-super-vl-free"
+        },
+        {
+          "label": "opencode/MiMo-V2.6-Flash Free",
+          "rawId": "opencode/mimo-v2.6-flash-free"
+        },
+        {
+          "label": "opencode/Nemotron 3.5 Lightning Free",
+          "rawId": "opencode/nemotron-3.5-lightning-free"
+        }
+      ],
+      "enabled": true,
+      "inlineWebGet": false,
+      "environmentHash": "runtime-input:v1:8e75270d078fd9b6b3cb06457f4002b20316c4a90440d3cb5cbf7d1a72537124",
+      "environmentVariables": "OPENCODE_ENABLE_EXA=1",
+      "modelAliases": {},
+      "preferredThinkingByModel": {},
+      "selectedMode": "build",
+      "thinkingOptionsByModel": {
+        "opencode/big-pickle": [
+          {
+            "label": "default",
+            "value": "default"
+          }
+        ],
+        "opencode/crux-alpha-free": [
+          {
+            "label": "None",
+            "value": "none"
+          },
+          {
+            "label": "Low",
+            "value": "low"
+          },
+          {
+            "label": "Medium",
+            "value": "medium"
+          },
+          {
+            "label": "High",
+            "value": "high"
+          },
+          {
+            "label": "Max",
+            "value": "max"
+          },
+          {
+            "label": "xHigh",
+            "value": "xhigh"
+          },
+          {
+            "label": "Default",
+            "value": "default"
+          }
+        ],
+        "opencode/deepseek-v4.1-flash-free": [
+          {
+            "label": "Low",
+            "value": "low"
+          },
+          {
+            "label": "High",
+            "value": "high"
+          },
+          {
+            "label": "Max",
+            "value": "max"
+          },
+          {
+            "label": "Default",
+            "value": "default"
+          }
+        ],
+        "opencode/hy4-flash-free": [
+          {
+            "label": "None",
+            "value": "none"
+          },
+          {
+            "label": "High",
+            "value": "high"
+          },
+          {
+            "label": "Default",
+            "value": "default"
+          }
+        ]
+      },
+      "visibleModels": [
+        "opencode/big-pickle",
+        "opencode/crux-alpha-free",
+        "opencode/deepseek-v4.1-flash-free",
+        "opencode/nemotron-3.5-lightning-free",
+        "opencode/hy4-flash-free"
+      ]
+    },
+    "pi": {
+      "cliPath": "",
+      "cliPathsByHost": {},
+      "catalogTimestamp": 0,
+      "discoveredModels": [],
+      "enabled": false,
+      "environmentHash": "",
+      "environmentVariables": "",
+      "modelAliases": {},
+      "preferredThinkingByModel": {},
+      "toolMode": "all",
+      "visibleModels": []
+    },
+    "deepseek": {
+      "enabled": false,
+      "codeMode": false,
+      "permissionMode": "normal",
+      "presetPlugins": "",
+      "cliPath": "",
+      "cliPathsByHost": {},
+      "environmentVariables": "",
+      "environmentHash": "",
+      "discoveredModels": [],
+      "visibleModels": [],
+      "modelAliases": {},
+      "preferredReasoningByModel": {}
+    }
+  },
+  "providerAdditionalArguments": {},
+  "settingsProvider": "opencode",
+  "lastSelectedChatModel": {
+    "providerId": "opencode",
+    "model": "opencode:opencode/big-pickle"
+  },
+  "favoriteModels": [],
+  "savedProviderModel": {
+    "claude": "haiku",
+    "opencode": "opencode:opencode/big-pickle",
+    "codex": "gpt-6-luna"
+  },
+  "savedProviderEffort": {
+    "claude": "high",
+    "opencode": "default",
+    "codex": "high"
+  },
+  "savedProviderServiceTier": {
+    "codex": "default"
+  },
+  "savedProviderThinkingBudget": {},
+  "savedProviderPermissionMode": {
+    "claude": "normal",
+    "opencode": "normal",
+    "codex": "normal"
+  },
+  "pendingProviderSessionInvalidations": {},
+  "lastCustomModel": "",
+  "maxWarmAgentProcesses": 5,
+  "providerDiagnosticLogsEnabled": false,
+  "providerDiagnosticLogDirectory": "",
+  "enableZenMode": true,
+  "zenHistoryHeight": 205,
+  "accessibleColors": false,
+  "zenModePosition": null,
+  "enableAutoScroll": true,
+  "showTabTitlesByDefault": true,
+  "chatFontScale": 100,
+  "deferMathRenderingDuringStreaming": true,
+  "expandFileEditsByDefault": false,
+  "chatViewPlacement": "right-sidebar",
+  "sessionAutoArchiveAfter": "off",
+  "hiddenProviderCommands": {}
+}

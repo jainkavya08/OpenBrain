@@ -1,0 +1,10 @@
+{
+  "opencodePath": "/usr/share/opencode/opencode-cli",
+  "defaultWorkingDirectory": "",
+  "environmentVariables": {},
+  "terminalFontSize": 14,
+  "terminalFontFamily": "monospace",
+  "newSessionArgs": "",
+  "shiftEnterNewline": false,
+  "defaultView": "web"
+}

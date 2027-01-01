@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "build": {
+      "prompt": "{file:/home/jainkavya/Documents/OpenBrain/.claudian/opencode/execution/7159d2ae-69c7-4a82-b740-53cbb1d8679a/system.md}"
+    },
+    "plan": {
+      "prompt": "{file:/home/jainkavya/Documents/OpenBrain/.claudian/opencode/execution/7159d2ae-69c7-4a82-b740-53cbb1d8679a/system.md}"
+    }
+  },
+  "mcp": {
+    "claudian_obsidian": {
+      "type": "remote",
+      "url": "http://127.0.0.1:43635/mcp",
+      "enabled": true,
+      "headers": {
+        "Authorization": "Bearer {env:CLAUDIAN_OBSIDIAN_TOOL_TOKEN}"
+      }
+    }
+  }
+}

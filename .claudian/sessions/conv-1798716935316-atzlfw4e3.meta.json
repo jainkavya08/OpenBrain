@@ -1,0 +1,58 @@
+{
+  "id": "conv-1798716935316-atzlfw4e3",
+  "providerId": "opencode",
+  "title": "# Task: Set up my Personal AI/ML Knowledge Wiki us...",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1798716935318,
+  "lastActivityAt": 1798723026718,
+  "sessionId": "ses_d341da721ffe5G45IjMn07QwOw",
+  "selectedModel": "opencode:opencode/big-pickle",
+  "selectedReasoning": "default",
+  "selectedPermissionMode": "build",
+  "selectedServiceTier": "default",
+  "turnModels": [
+    {
+      "userTurnOrdinal": 1,
+      "userMessageId": "msg_2a7929462d2e4818992b808e9b7558eb",
+      "inputDigest": "55525f7e12b62a0d85ea6a19b30de9aceadb1a6eaa62d188a85f42a2a5734e22",
+      "assistantMessageId": "msg_2cbe96a9b001o4ktvaoKumT7eb",
+      "modelName": "opencode/Big Pickle"
+    },
+    {
+      "userTurnOrdinal": 2,
+      "userMessageId": "msg_057a0261ce8f442a83c57255121d41b0",
+      "inputDigest": "18873d3e7603c59cb8ee5bc92d30248070a334a3ba980c44e9a4e64db560e57f",
+      "assistantMessageId": "msg_2cbfd804e001f2p3d9v2lqXASx",
+      "modelName": "opencode/Big Pickle"
+    },
+    {
+      "userTurnOrdinal": 3,
+      "inputDigest": "75f769952857cc50e05da33fbeffab87dc5fda48ad92d323fa0f6cdacefe2e08",
+      "assistantMessageId": "msg_2cc0a45020018Ye8aeJC7bdiuy",
+      "modelName": "opencode/Big Pickle"
+    },
+    {
+      "userTurnOrdinal": 4,
+      "userMessageId": "msg_5f370c9694ae4318b8ef9b2608fd5599",
+      "inputDigest": "b435f78a7924ea29834f996f1e2c00e72b808876a0eb75c92a5a4129f09ae43b",
+      "assistantMessageId": "msg_2cc3f01a300170a7rW3Q4HsWPg",
+      "modelName": "opencode/Big Pickle"
+    }
+  ],
+  "providerState": {
+    "sessionId": "ses_d341da721ffe5G45IjMn07QwOw",
+    "nativeVersion": 2,
+    "databasePath": "/home/jainkavya/.local/share/opencode/opencode.db",
+    "nativeConversationContextEstablished": true
+  },
+  "usage": {
+    "model": "opencode/big-pickle",
+    "inputTokens": 537,
+    "cacheReadInputTokens": 129280,
+    "cacheCreationInputTokens": 0,
+    "contextTokens": 130921,
+    "contextWindow": 200000,
+    "contextWindowIsAuthoritative": true,
+    "percentage": 65
+  }
+}

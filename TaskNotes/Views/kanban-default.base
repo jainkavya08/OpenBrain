@@ -66,4 +66,4 @@ views:
         direction: DESC
     columnWidth: 280
     hideEmptyColumns: false
-    collapsedColumns: '{"note.status":["open","none"]}'
+    collapsedColumns: '{"note.status":["done"]}'

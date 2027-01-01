@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "b022fc0016ee10e7",
+        "id": "65982f3fd21183a5",
         "type": "tabs",
         "children": [
           {
-            "id": "dbfe42fd1be7966d",
+            "id": "9e39bcced7e780c3",
             "type": "leaf",
             "state": {
-              "type": "tidylinks-view",
-              "state": {
-                "file": "Bookmarks/Website.md"
-              },
-              "icon": "bookmark",
-              "title": "Website"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -81,7 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 275.578125
+    "width": 403.01171875
   },
   "right": {
     "id": "fd75085d95c3b38f",
@@ -97,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TaskNotes/Views/tasks-default.base",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +113,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "tasks/2026-12-28.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -125,41 +121,11 @@
             }
           },
           {
-            "id": "a7540956ad0959a6",
-            "type": "leaf",
-            "state": {
-              "type": "tag",
-              "state": {
-                "sortOrder": "frequency",
-                "useHierarchy": true,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-tags",
-              "title": "Tags"
-            }
-          },
-          {
-            "id": "118e88a772103b74",
-            "type": "leaf",
-            "state": {
-              "type": "all-properties",
-              "state": {
-                "sortOrder": "frequency",
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-archive",
-              "title": "All properties"
-            }
-          },
-          {
             "id": "453c00acf70d7a6c",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Bookmarks/Website.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -182,28 +148,38 @@
             }
           },
           {
-            "id": "4b7fab2e37bd287e",
+            "id": "435e77c32ec42dd6",
             "type": "leaf",
             "state": {
               "type": "bases",
               "state": {
-                "file": "TaskNotes/Views/tasks-default.base",
-                "viewName": "Today"
+                "file": "TaskNotes/Views/mini-calendar-default.base",
+                "viewName": "Due"
               },
               "icon": "tasknotes-simple",
-              "title": "tasks-default"
+              "title": "mini-calendar-default"
+            }
+          },
+          {
+            "id": "6d72177810dec08d",
+            "type": "leaf",
+            "state": {
+              "type": "oh-my-claudian-view",
+              "state": {},
+              "icon": "bot",
+              "title": "Oh My Claudian"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 395.33203125,
-    "collapsed": true
+    "width": 434.73046875
   },
   "left-ribbon": {
     "hiddenItems": {
+      "tasknotes:Open mini calendar view": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -212,7 +188,6 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "fast-note-sync:FNS Menu": false,
-      "tasknotes:Open mini calendar view": false,
       "tasknotes:Open calendar view": false,
       "tasknotes:Open tasks view": false,
       "tasknotes:Open agenda view": false,
@@ -220,55 +195,64 @@
       "tasknotes:Open Pomodoro timer": false,
       "tasknotes:Create new task": false,
       "obsidian-git:Open Git source control": false,
-      "linkshelf:LinkStowr Sync": false,
-      "atelier-home:Open The Atelier Studio": false,
-      "atelier-home:Open Atelier Full Calendar": false,
-      "atelier-home:Toggle Sticky Jot Overlay": false,
-      "openmarks:Open OpenMarks": false,
-      "clip-tidy:Clip Tidy：整理记录": false
+      "callout-studio:Quick insert block callout": false,
+      "learnkit:LearnKit": false,
+      "vault-agents:New Conduit chat": false,
+      "opencode:Opencode terminal": false,
+      "opencode:Opencode conversations": false,
+      "oh-my-claudian:Open Oh My Claudian": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "dbfe42fd1be7966d",
+  "active": "81ca32e22a3835c9",
   "lastOpenFiles": [
+    "TaskNotes/Tasks/fix car song issue.md",
+    "Personal Wiki/AI/ML/wiki/sources/the-hundred-page-machine-learning-book.md",
+    "Personal Wiki/AI/ML/wiki/concepts/gradient-descent.md",
+    "Personal Wiki/AI/ML/wiki/concepts/linear-algebra.md",
+    "Personal Wiki/AI/ML/wiki/concepts/ensemble-learning.md",
+    "Personal Wiki/AI/ML/wiki/concepts/calculus.md",
+    "Personal Wiki/AI/ML/wiki/index.md",
+    "Personal Wiki/AI/INDEX.md",
+    "Personal Wiki/AI/ML/wiki/log.md",
+    "Personal Wiki/AI/ML/raw/books/2019BurkovTheHundred-pageMachineLearning.pdf",
+    "Personal Wiki/AI/scripts/ingest-state.json",
+    "Personal Wiki/AI/NLP/wiki/concepts/word-embeddings.md",
+    "Personal Wiki/AI/DL/wiki/concepts/deep-learning.md",
+    "Personal Wiki/AI/DL/wiki/concepts/backpropagation.md",
+    "Personal Wiki/AI/DL/wiki/concepts/neural-networks.md",
+    "Personal Wiki/AI/ML/wiki/concepts/linear-regression.md",
+    "Personal Wiki/AI/ML/wiki/concepts/model-performance-assessment.md",
+    "Personal Wiki/AI/ML/wiki/concepts/underfitting-and-overfitting.md",
+    "Personal Wiki/AI/ML/wiki/concepts/supervised-learning.md",
+    "Personal Wiki/AI/ML/wiki/concepts/regularization.md",
+    "Personal Wiki/AI/ML/wiki/concepts/matrix-operations.md",
+    "Personal Wiki/AI/ML/wiki/concepts/probability.md",
+    "Personal Wiki/AI/scripts/__pycache__/wiki.cpython-315.pyc",
+    "Personal Wiki/AI/scripts/__pycache__",
+    "Personal Wiki/AI/ML/raw/books/Unconfirmed 23157.crdownload",
+    "Personal Wiki/AI/AGENTS.md",
+    "Notes/Flux/Meeting Notes.md",
+    "Personal Wiki/AI/Cross-Domain/log.md",
+    "Personal Wiki/AI/LOG.md",
+    "Personal Wiki/AI/README.md",
+    "Personal Wiki/AI/scripts/wiki.py",
+    "Personal Wiki/AI/scripts/concept-map.json",
+    "Personal Wiki/AI/scripts",
+    "Personal Wiki/AI/Cross-Domain/synthesis",
+    "Personal Wiki/AI/Cross-Domain/concepts",
+    "Personal Wiki/AI/AI-Agents/wiki/log.md",
+    "_tidylinks-assets/icon-instagram.png",
+    "_tidylinks-assets/cover-DhkiToKyDgc.jpg",
+    "_tidylinks-assets/cover-Dhkd2x_o0kU.jpg",
+    "_tidylinks-assets/icon-learnsystemdesign.svg",
+    "_tidylinks-assets/cover-learnsystemdesign.png",
     "_tidylinks-assets/icon-lllab.svg",
     "_tidylinks-assets/cover-01smfic11dk14e.jpg",
-    "_tidylinks-assets/icon-0zkcw8w1yygprj.ico",
     "_tidylinks-assets/cover-1da8emo1g0777j.png",
-    "Bookmarks/Website.md",
-    "Bookmarks/Website.md",
     "_tidylinks-assets/custom-136tgnv1362akx.png",
-    "Bookmarks/Instagram Links.md",
-    "New link board.md",
-    "Bookmarks",
-    "TaskNotes/Views/agenda-default.base",
-    "TaskNotes/Tasks/20261230124300 - test.md",
-    "Templates/Area.md",
-    "Projects/Welcome to The Atelier.md",
-    "Templates/Script.md",
-    "Templates/Book Note.md",
-    "Templates/Goal.md",
-    "Templates/Project.md",
-    "Templates/Weekly Review.md",
-    "Templates/Daily Note.md",
-    "Templates",
-    "Content",
-    "Books",
-    "Goals",
-    "Areas",
-    "Projects",
-    "Daily",
-    "_tidylinks-assets/cover-0nyevvv16b4hpn.png",
-    "Untitled.md",
-    "TaskNotes/Tasks/20261230083613 - ratio and proportion planning.md",
-    "Notes/Flux/Meeting Notes.md",
-    "Notes/Flux/Flux Requirements.md",
-    "TaskNotes/Tasks/20261229195722 - hiring post.md",
-    "TaskNotes/Tasks/20261229195233 - careers tab.md",
-    "AGENTS.md",
-    "TaskNotes/Tasks/20261229102701 - flux website update.md",
-    "TaskNotes/Tasks/20261229182750 - Advance Static Var Generator.md",
-    "TaskNotes/Tasks/20261229182749 - Active Harmonic Filter.md",
-    "TaskNotes/Tasks/20261229182747 - capacitor.md",
-    "TaskNotes/Tasks/20261229182748 - Static voltage regulator.md"
+    "_tidylinks-assets/cover-0nyevvv16b4hpn.png"
   ]
 }

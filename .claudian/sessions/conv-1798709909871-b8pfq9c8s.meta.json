@@ -1,0 +1,37 @@
+{
+  "id": "conv-1798709909871-b8pfq9c8s",
+  "providerId": "opencode",
+  "title": "Task",
+  "createdAt": 1798709909872,
+  "lastActivityAt": 1798709953532,
+  "sessionId": "ses_d3488db37ffeNUUN4L5K9gmeF6",
+  "selectedModel": "opencode:opencode/big-pickle",
+  "selectedPermissionMode": "build",
+  "selectedServiceTier": "default",
+  "turnModels": [
+    {
+      "userTurnOrdinal": 1,
+      "userMessageId": "msg_2bb8a992329a4b8f882f9d95968286a4",
+      "inputDigest": "ee206e9e76c279cbb307c805464fde6a591a99dfb5fe2b17c3edfa8be6388df6",
+      "assistantMessageId": "msg_2cb7768a9001eNtv29pFVeBG0g",
+      "modelName": "opencode/Big Pickle"
+    }
+  ],
+  "providerState": {
+    "sessionId": "ses_d3488db37ffeNUUN4L5K9gmeF6",
+    "nativeVersion": 2,
+    "databasePath": "/home/jainkavya/.local/share/opencode/opencode.db",
+    "nativeConversationContextEstablished": true
+  },
+  "isPinned": true,
+  "usage": {
+    "model": "opencode/big-pickle",
+    "inputTokens": 3224,
+    "cacheReadInputTokens": 18944,
+    "cacheCreationInputTokens": 0,
+    "contextTokens": 23593,
+    "contextWindow": 200000,
+    "contextWindowIsAuthoritative": true,
+    "percentage": 12
+  }
+}

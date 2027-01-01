@@ -19,13 +19,14 @@
   "baseline-style@@tab-text-align": "center",
   "baseline-style@@file-header-visibility": "view-header-title-hover",
   "baseline-style@@colorful-folders": "colorful-folders-dot",
-  "baseline-style@@nav-item-active-style": "nav-item-subtle",
+  "baseline-style@@nav-item-active-style": "nav-item-dot",
   "baseline-style@@full-item-name": false,
   "baseline-style@@bold-folders": true,
   "baseline-style@@nav-indentation-guide-width": 1,
-  "baseline-style@@nav-indentation-guide-color": "var(--text-faint)",
+  "baseline-style@@nav-indentation-guide-color": "var(--background-modifier-border-hover)",
   "baseline-style@@colorful-frame": false,
   "baseline-style@@empty-state-logo-off": false,
   "baseline-style@@hover-ribbon": false,
-  "baseline-style@@bold-color@@dark": "#DC6565"
+  "baseline-style@@bold-color@@dark": "#DC6565",
+  "baseline-style@@large-new-note": false
 }

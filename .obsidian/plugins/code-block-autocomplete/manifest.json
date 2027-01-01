@@ -1,0 +1,9 @@
+{
+	"id": "code-block-autocomplete",
+	"name": "Code Block Autocomplete",
+	"version": "1.2.0",
+	"minAppVersion": "1.4.0",
+	"description": "Autocomplete keywords and HTML/JSX tags in code blocks: JavaScript, TypeScript, React, CSS, Python, SQL, Bash and more.",
+	"author": "Noma",
+	"isDesktopOnly": false
+}

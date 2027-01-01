@@ -1,0 +1,157 @@
+{
+  "callouts": [],
+  "settings": {
+    "autocomplete": {
+      "enabled": true
+    },
+    "competitorImportBannerHandled": false,
+    "contextMenu": {
+      "enabled": true,
+      "items": {
+        "heading": [
+          {
+            "enabled": true,
+            "id": "cutSection"
+          },
+          {
+            "enabled": true,
+            "id": "copySection"
+          },
+          {
+            "enabled": true,
+            "id": "deleteSection"
+          },
+          {
+            "enabled": true,
+            "id": "edit"
+          },
+          {
+            "enabled": true,
+            "id": "openSettings"
+          }
+        ],
+        "inline": [
+          {
+            "enabled": true,
+            "id": "edit"
+          },
+          {
+            "enabled": true,
+            "id": "openSettings"
+          }
+        ],
+        "regular": [
+          {
+            "enabled": true,
+            "id": "copyMarkdown"
+          },
+          {
+            "enabled": true,
+            "id": "foldDefaults"
+          },
+          {
+            "enabled": true,
+            "id": "edit"
+          },
+          {
+            "enabled": true,
+            "id": "openSettings"
+          }
+        ]
+      }
+    },
+    "customCommands": [],
+    "customPalettes": [],
+    "disabledFixedCommands": [],
+    "fallbackCalloutId": "note",
+    "globalStyle": {
+      "alignContentWithTitle": false,
+      "borderRadius": 4,
+      "borderSides": {
+        "bottom": false,
+        "left": false,
+        "right": false,
+        "top": false
+      },
+      "borderWidth": 2.5,
+      "contentScale": 1,
+      "heading": {
+        "borderRadius": 4,
+        "borderSides": {
+          "bottom": false,
+          "left": false,
+          "right": false,
+          "top": false
+        },
+        "borderWidth": 1.5,
+        "marginTop": 0.5,
+        "paddingBottom": 0.25,
+        "paddingTop": 0.25
+      },
+      "inline": {
+        "borderRadius": 16,
+        "borderSides": {
+          "bottom": false,
+          "left": false,
+          "right": false,
+          "top": false
+        },
+        "borderWidth": 1.5,
+        "fontScale": 1
+      },
+      "titleScale": 1
+    },
+    "headingCallouts": {
+      "enabled": true,
+      "refCleanTitles": true,
+      "refShowIcon": true,
+      "showFoldArrow": true
+    },
+    "iconLibraries": {
+      "hidden": [
+        "emoji"
+      ],
+      "order": []
+    },
+    "iconSources": {
+      "lastCategory": {
+        "material": ""
+      },
+      "lastEmojiSkinTone": 0,
+      "materialStyleDefault": "rounded",
+      "materialWeightDefault": 300
+    },
+    "inlineCallouts": {
+      "allowContent": true,
+      "enabled": true
+    },
+    "language": "auto",
+    "metadataColors": {
+      "enabled": true
+    },
+    "quickInsertSource": "all",
+    "suggestions": {
+      "callouts": true,
+      "metadata": true,
+      "metadataWords": [],
+      "themeCallouts": true,
+      "themeMetadata": true
+    },
+    "themeCalloutStyles": {
+      "enabled": true
+    },
+    "userImages": [],
+    "welcomeSeen": false
+  },
+  "version": 5,
+  "calloutStudioSync": {
+    "version": 2,
+    "stamps": {
+      "[\"settings\",\"iconLibraries\",\"hidden\"]": [
+        1,
+        "76dcdc49-31fa-4dd8-bddd-70811a2cc4b1"
+      ]
+    },
+    "fingerprint": "5e27f85ab51119e8"
+  }
+}

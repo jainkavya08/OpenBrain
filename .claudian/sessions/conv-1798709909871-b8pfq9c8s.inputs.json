@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "conversationId": "conv-1798709909871-b8pfq9c8s",
+  "records": [
+    {
+      "schemaVersion": 1,
+      "id": "msg-1798709910149-9kus60r",
+      "userTurnOrdinal": 1,
+      "state": "accepted",
+      "localMessageId": "msg-1798709909859-zhsu688",
+      "timestamp": 1798709909859,
+      "rawDisplayText": "/status",
+      "canonicalText": "/status",
+      "images": [],
+      "contentDigest": "ee206e9e76c279cbb307c805464fde6a591a99dfb5fe2b17c3edfa8be6388df6",
+      "providerUserMessageId": "msg_2bb8a992329a4b8f882f9d95968286a4",
+      "providerAssistantMessageId": "msg_2cb7768a9001eNtv29pFVeBG0g"
+    }
+  ]
+}

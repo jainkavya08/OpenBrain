@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "claudian-execution-passive": {
+      "description": "Claudian passive execution agent.",
+      "mode": "primary",
+      "permission": {
+        "*": "deny",
+        "external_directory": "deny"
+      },
+      "prompt": "{file:/home/jainkavya/Documents/OpenBrain/.claudian/opencode/execution/600807c9-00c8-4298-9c39-8380b2e27e34/system.md}"
+    }
+  },
+  "default_agent": "claudian-execution-passive"
+}

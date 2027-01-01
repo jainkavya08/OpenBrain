@@ -1,0 +1,78 @@
+{
+  "handleColorMode": "theme",
+  "handleColor": "#8a8a8a",
+  "handleVisibility": "hover",
+  "handleIcon": "grip-dots",
+  "enableHandleCapsule": true,
+  "customHandleIcon": "grip-vertical",
+  "handleSize": 20,
+  "indicatorColorMode": "theme",
+  "indicatorColor": "#7a7a7a",
+  "enableMultiLineSelection": true,
+  "mobileDragLongPressMs": 200,
+  "mouseRangeSelectLongPressMs": 700,
+  "autoScrollEdgeZonePx": 60,
+  "autoScrollMaxSpeedPx": 12,
+  "disableMobileDragModeAfterDrop": true,
+  "enableMobileTextLongPressDrag": true,
+  "mobileDragModeToggleEnabled": true,
+  "enableBlockSelectionHighlight": true,
+  "selectionVisualStyle": "subtle",
+  "handleHorizontalOffsetPx": 0,
+  "handleGutterPosition": "left",
+  "customBlockStyles": [],
+  "enableActionCopyLink": true,
+  "enableActionCopy": true,
+  "enableActionCut": true,
+  "enableActionDelete": true,
+  "blockMenuOrders": {
+    "root": [
+      "paragraph",
+      "heading",
+      "list",
+      "quote",
+      "callout",
+      "code-block",
+      "math-block",
+      "mermaid",
+      "comment",
+      "custom"
+    ],
+    "heading": [
+      "heading-1",
+      "heading-2",
+      "heading-3",
+      "heading-4",
+      "heading-5",
+      "heading-6"
+    ],
+    "list": [
+      "list-unordered",
+      "list-ordered",
+      "list-task"
+    ],
+    "callout": [
+      "callout-note",
+      "callout-abstract",
+      "callout-info",
+      "callout-todo",
+      "callout-tip",
+      "callout-success",
+      "callout-question",
+      "callout-warning",
+      "callout-failure",
+      "callout-danger",
+      "callout-bug",
+      "callout-example",
+      "callout-quote"
+    ],
+    "custom": [],
+    "actions": [
+      "copy-link",
+      "copy",
+      "cut",
+      "delete"
+    ]
+  },
+  "schemaVersion": 16
+}

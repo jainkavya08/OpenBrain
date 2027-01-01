@@ -1,0 +1,21 @@
+{
+  "tabManagerState": {
+    "openTabs": [
+      {
+        "tabId": "tab-1798710014643-3e2gy53",
+        "conversationId": "conv-1798716935316-atzlfw4e3"
+      }
+    ],
+    "activeTabId": "tab-1798710014643-3e2gy53"
+  },
+  "sessionOrganization": {
+    "mode": "recent",
+    "groups": [],
+    "collapsed": [],
+    "recent": [
+      "conv-1798716935316-atzlfw4e3",
+      "conv-1798709909871-b8pfq9c8s"
+    ],
+    "homeSummary": true
+  }
+}
